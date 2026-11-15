@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instalar Alquife con APT</title>
+  <style>
+    body { max-width: 52rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.6 system-ui, sans-serif; }
+    pre { padding: 1rem; overflow-x: auto; background: #f2f2f2; }
+    code { font-family: monospace; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Instalar Alquife con APT</h1>
+    <p><a href="https://github.com/jmmanzano/alquife">Alquife</a> es un cliente de música Subsonic para terminal. Este repositorio ofrece paquetes firmados para Debian y Ubuntu en arquitectura <code>amd64</code>.</p>
+    <p>Los paquetes se compilan en Ubuntu 22.04. Las versiones anteriores y otras distribuciones pueden no disponer de las bibliotecas necesarias. Necesitarás <code>curl</code>, <code>gpg</code> y permisos de administrador.</p>
+
+    <h2>1. Descargar y verificar la clave</h2>
+    <pre><code>curl -fsSLo alquife-key.gpg https://jmmanzano.github.io/alquife-apt/key.gpg
+gpg --show-keys --fingerprint alquife-key.gpg</code></pre>
+    <p>Compara la huella completa mostrada con la proporcionada por el mantenedor mediante un canal independiente y fiable. Si no puedes verificarla o no coincide, no continúes. La descarga de la clave y su huella desde este mismo sitio no constituye una verificación independiente.</p>
+
+    <h2>2. Configurar el repositorio e instalar</h2>
+    <p>Una vez verificada la clave, ejecuta:</p>
+    <pre><code>sudo install -D -m 644 alquife-key.gpg /usr/share/keyrings/alquife-archive-keyring.gpg
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/alquife-archive-keyring.gpg] https://jmmanzano.github.io/alquife-apt stable main" | sudo tee /etc/apt/sources.list.d/alquife.list
+sudo apt update
+sudo apt install alquife
+alquife</code></pre>
+    <p>APT instalará FFmpeg y las demás dependencias disponibles necesarias.</p>
+
+    <h2>Actualización</h2>
+    <pre><code>sudo apt update
+sudo apt upgrade</code></pre>
+    <p>Desactiva el actualizador automático de Alquife en Settings y utiliza APT para mantener el paquete actualizado.</p>
+
+    <h2>Desinstalación</h2>
+    <pre><code>sudo apt remove alquife
+sudo rm /etc/apt/sources.list.d/alquife.list
+sudo rm /usr/share/keyrings/alquife-archive-keyring.gpg
+sudo apt update</code></pre>
+    <p>Consulta el <a href="https://github.com/jmmanzano/alquife">proyecto Alquife</a> para obtener más información.</p>
+  </main>
+</body>
+</html>
