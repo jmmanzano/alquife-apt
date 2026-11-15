@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 15 Nov 2026 12:04:31 +0000
+Label: Alquife
+Origin: Alquife
+Suite: stable
+MD5Sum:
+ 482b8338d754d96ad64560d6a99d8ee9              138 Release
+ abccc27a07c43cc74d9c01d96885afdd            12101 main/binary-amd64/Packages
+ 4f89295eeb58602959ea28a100e330c6             5135 main/binary-amd64/Packages.gz
+SHA1:
+ 7da39ee786771154ec0d631c0037c9a201fd4f0e              138 Release
+ f29afd0d113d5b72961b85bb6278a933aee0db70            12101 main/binary-amd64/Packages
+ e770aac9f6914fadda17800518185b919248851a             5135 main/binary-amd64/Packages.gz
+SHA256:
+ 07cc33058c1424fb3eb89b3c0831ec259123182abfee9375833cafa91010421d              138 Release
+ 0a808cfaddc0c3088a4f806d0696664671a3b5a7f777f1528fbaf36b3d7228cc            12101 main/binary-amd64/Packages
+ 7e84d3a07fbcba4380336551fba8285cf2e65b466404a8b803de9aa4f9a07afc             5135 main/binary-amd64/Packages.gz
+SHA512:
+ 1dffcf078ddf067cbf0e0358bfc7a35938e1f6e275e5dd76093cd06dd5239b1bb75b555dad789d5d94ff694308b774eef83df72eeba7e72375528e353b61b5b2              138 Release
+ a63f4e56555b4986c5fa79790964186e23a58e57d04e953a9f2b16ac58fd96789c069719b8ce8adc01dae2f85e9656295dd9c906f99d0c3e631efed11cc32c4d            12101 main/binary-amd64/Packages
+ a4f2412dfafa144ac40965304559e6b70c413a4b38fc4b5adb5841d2266cfa63478070bb144fa5cef9fb7141b2ffd4ae66adb937775135a0c642c4c8af0836dd             5135 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEa2hPs/w/SQsismlRz47sfA+QSvAFAmr5n88ACgkQz47sfA+Q
+SvBLVg/9HPN5RAOsTymW2x2PSXKxt65XNgGKUM0aosgCydPkkhl0c4EXuR9jSBXb
+l3/x6THCDIlHbmRbxzZBI5myq/1uYk2X9VjjfHcz2djJQ2Ycw2D+G0ZcFXsH3RdQ
+eMDUGedANpKLJYFupoBxCGEB2ApYpF9K4t4ZPCZb/AOzVmJuY8In91zh5rxpHP3s
+4z80eFGzAsvxZnWt9rghcR7rVF91ITMGivrR3fjmJJKc+k58WjP1E0ZkWxphuuBi
+1YJfHknVxZVVTvq81BjpE3EKQ+j1Mt9la3a6kroXD/asT0OTaFyN8ZYpCaEoF8hT
+CXBtpKZrGQlSg2fpq2NP/3/XNxf1+HuRA0lAJY2IhzZvUt+WQZ4x33eUzEu10cDS
+IdmsG7x5VLDw1mIXDMCm/JiitH8cH52UHK9Wot5f2toLpqiCFBLwPr+tbVkdaPgr
+bcMaBv4QGEgOIzQpXCa5ePBzWkmwGBKKklwBTaOgXe/58uunAZgptGMOC7hIYD9n
+RsrvDk/E1913axA/70k+SjvHj822dKPgd3zUfLAxUnkfLEzQy8X61uXwvl8+q5EG
+DBTOzYbNSEZaLd+C+Rqbq1Bf1x9QWEPlTxsPguwdyrpb0fYV/IWHZR/w++sV3BHF
+RIk+T9aj/qlM71UT9xYXpFP+h/zFar+CnSlnFOqLgSG0Yyi3/y4=
+=Hiuw
+-----END PGP SIGNATURE-----
