@@ -338,3 +338,23 @@ Description: A terminal-based Subsonic music client with FFmpeg audio playback
  use Unicode color blocks. Try a terminal that supports Kitty graphics or Sixel,
  or reduce the terminal font size to give the fallback more cells to work with.
 
+Package: alquife
+Architecture: amd64
+Version: 1.0.0-1
+Priority: optional
+Maintainer: alquife contributors
+Installed-Size: 27458
+Depends: ffmpeg, libasound2 (>= 1.0.29), libc6 (>= 2.35), libssl3 (>= 3.0.0~~alpha1)
+Recommends: libegl1, libwayland-client0, libwayland-egl1, libxkbcommon0
+Filename: pool/main/alquife_1.0.0-1_amd64.deb
+Size: 8559656
+MD5sum: 9732902cf2acf197cbd74fff201bc8fe
+SHA1: 703659fac7dec24610520b7c5e8a5ff48c9a25f5
+SHA256: b2b0026d3629d1fa5af1917d8bccef42dcbcfe71e08dad61dccf023233411980
+SHA512: c87f3400262470f336eb8de58768f08b17944a44f7179b93a5b7b9b193b48a01d950dd9dea9b00ef6f0c8265097a71826f41756bd3b7ea1e63f08d182c8461ec
+Homepage: https://github.com/jmmanzano/alquife
+Description: A Subsonic music client for the terminal and the desktop, powered by FFmpeg
+ Plays the music and radio stations of Subsonic-compatible servers such as
+ Navidrome, in the terminal or in a window compatible with classic Winamp skins.
+ It has an equalizer, playlists and a cache to listen without a connection.
+
