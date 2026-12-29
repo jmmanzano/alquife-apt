@@ -378,3 +378,23 @@ Description: A Subsonic music client for the terminal and the desktop, powered b
  Navidrome, in the terminal or in a window compatible with classic Winamp skins.
  It has an equalizer, playlists and a cache to listen without a connection.
 
+Package: alquife
+Architecture: amd64
+Version: 1.0.2-1
+Priority: optional
+Maintainer: alquife contributors
+Installed-Size: 28329
+Depends: ffmpeg, libasound2 (>= 1.0.29), libc6 (>= 2.35), libssl3 (>= 3.0.0~~alpha1)
+Recommends: libegl1, libwayland-client0, libwayland-egl1, libxkbcommon0
+Filename: pool/main/alquife_1.0.2-1_amd64.deb
+Size: 8896344
+MD5sum: 9155b82a8477b9997c383f291a246c42
+SHA1: 9e00209fdfc3ffe1f36e6bc5e22b17e3fcab3975
+SHA256: c710f62bdd822229dce62fe7155094c62fc333810e705196737ff06856d56c76
+SHA512: bb0621295f5564ab90f5151eb48ae0b63fa3e160899f103e6bf10d5222f2a4102b2f82fcf5b2d0aa074d2bcd84a838ba98c3d73b54f282bfa77efacefa62c73a
+Homepage: https://github.com/jmmanzano/alquife
+Description: A Subsonic music client for the terminal and the desktop, powered by FFmpeg
+ Plays the music and radio stations of Subsonic-compatible servers such as
+ Navidrome, in the terminal or in a window compatible with classic Winamp skins.
+ It has an equalizer, playlists and a cache to listen without a connection.
+
