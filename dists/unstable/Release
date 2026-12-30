@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: unstable
+Components: main
+Date: Wed, 30 Dec 2026 22:53:53 +0000
+Label: Ramal
+Origin: Ramal
+Suite: unstable
+MD5Sum:
+ 7e508f90db78bea01032b482b45bfbf0              138 Release
+ 467fa6be13725ff6209b2b4b162ff17a              803 main/binary-amd64/Packages
+ 6af7c7840f175abf763f10e4ddffad72              567 main/binary-amd64/Packages.gz
+SHA1:
+ eadc5267959bda86c52dc8fcd4723a764fbca7a6              138 Release
+ 93d850f90385134078f24a8804cb04373c667da7              803 main/binary-amd64/Packages
+ e7f3083dee60c42e2640de73656176eb566cd4a0              567 main/binary-amd64/Packages.gz
+SHA256:
+ cff28c57fea0de55232e4889d8ad559bb924ba2b6eda5951b8577f4ad0b30fba              138 Release
+ 3366b78d5f2085bd111f1410ff9cdd15807b1dc7f9834e0663bb11b8ed4c8ef6              803 main/binary-amd64/Packages
+ a219f7cbdc36f31aa524d8631aaa64a88db5288282b89aa9f4ed0778bde15580              567 main/binary-amd64/Packages.gz
+SHA512:
+ 7a285b2384ee3a9b972a7ad1baa64a0cb883a3aeb25ed18f322a102dbb5233e4a9e2d57b7fa41667baa0413fc119a2dc9966f87b6feff1b9b8075f5e4e82712c              138 Release
+ 28aec48bf8cdd9db579972bdb148d4ecf72aa2adeb9f15b5aff306ab6a2232ce7b93a345a67a56ee18dd52fdea25c7f07907924e6c24f579a5bb8addf58d57ad              803 main/binary-amd64/Packages
+ 28429ae128f50a8477e78b9ffe057c0b67411e15dc26be79cc7f64f29c3d5fe784ab0921e28289be6b6a2378ecc9bb041ff61abc65b4f53277dc92a9a440685c              567 main/binary-amd64/Packages.gz

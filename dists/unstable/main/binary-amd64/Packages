@@ -1,0 +1,20 @@
+Package: ramal
+Architecture: amd64
+Version: 2.0.0~rc.4-1
+Priority: optional
+Section: devel
+Maintainer: José Miguel Manzano
+Installed-Size: 35598
+Depends: git, libc6 (>= 2.43)
+Filename: pool/unstable/ramal-linux-amd64.deb
+Size: 10842168
+MD5sum: 6331486ec35344e3ac6be98e0a1578b3
+SHA1: f0df2fa45fd75b23d6b5619a802c2c5cf55ba3f3
+SHA256: b5728c115d83b905b220513a0254653592e7fda7da37a5fc4e8d2a9052ebd926
+SHA512: b1c9ceea51dcfeecff70454aeb2295e1d51740ed58e59118b63029baa0a6a5724ae22fdbaac371f57a3311b00cc1cfc958341480304bad90a69e72c78db72a6f
+Homepage: https://github.com/jmmanzano/ramal
+Description: A small, personal visual git client
+ A visual git client: commit graph with branch pills, diffs, blame, stashes,
+ interactive rebase, conflicts and a built-in terminal. Drives the installed git
+ command line.
+
